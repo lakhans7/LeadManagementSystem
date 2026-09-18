@@ -1,0 +1,7 @@
+:root { --ink: #172536; --muted: #8090a0; --line: #e7edf2; --paper: #f7f9fb; --blue: #2e7ff0; --navy: #132b43; }
+* { box-sizing: border-box; padding: 0; margin: 0; }
+html, body { min-height: 100%; max-width: 100vw; overflow-x: hidden; }
+body { color: var(--ink); background: var(--paper); font-family: Georgia, "Times New Roman", serif; -webkit-font-smoothing: antialiased; }
+button, select { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+a { color: inherit; text-decoration: none; }
